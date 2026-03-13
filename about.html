@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebsiteMax | About</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #050505;
+        }
+
+        .glass-nav {
+            background: rgba(5, 5, 5, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .glass-card {
+            background: linear-gradient(145deg, rgba(255,255,255,0.03) 0%, rgba(255,255,255,0.01) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .glass-card:hover {
+            background: linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to bottom right, #ffffff 0%, #a1a1aa 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gradient-text-accent {
+            background: linear-gradient(135deg, #60a5fa 0%, #c084fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .glow-bg {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(100px);
+            z-index: 0;
+            opacity: 0.4;
+            pointer-events: none;
+        }
+
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .mockup-window {
+            background: linear-gradient(180deg, rgba(30,30,30,1) 0%, rgba(15,15,15,1) 100%);
+            border: 1px solid rgba(255,255,255,0.05);
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.1);
+        }
+    </style>
+</head>
+<body class="text-gray-300 antialiased selection:bg-blue-500/30 selection:text-white relative overflow-x-hidden">
+
+    <!-- Ambient Background Glows -->
+    <div class="glow-bg bg-blue-600/20 w-[600px] h-[600px] top-[-200px] left-[-200px]"></div>
+    <div class="glow-bg bg-purple-600/20 w-[500px] h-[500px] top-[20%] right-[-100px]"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav fixed top-0 w-full z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center">
+                <img src="original.png" alt="Company Logo" class="h-10 w-auto">
+            </a>
+            
+            <div class="hidden md:flex items-center gap-8">
+                <a href="services.html" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">Services</a>
+                <a href="work.html" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">Work</a>
+                <a href="pricing.html" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">Pricing</a>
+                <a href="reviews.html" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">Reviews</a>
+                <a href="about.html" class="text-sm font-medium text-white transition-colors">About</a>
+            </div>
+
+            <a href="contact.html" class="hidden md:inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium text-white transition-all bg-white/5 border border-white/10 rounded-full hover:bg-white/10 hover:border-white/20">
+                Contact Us
+            </a>
+
+            <!-- Mobile menu button -->
+            <button id="mobile-menu-btn" class="md:hidden text-gray-400 hover:text-white">
+                <iconify-icon icon="solar:hamburger-menu-linear" width="24" stroke-width="1.5"></iconify-icon>
+            </button>
+        </div>
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 w-full glass-nav flex-col border-b border-white/10 p-6 gap-4 shadow-xl">
+            <a href="services.html" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Services</a>
+            <a href="work.html" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Work</a>
+            <a href="pricing.html" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Pricing</a>
+            <a href="reviews.html" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Reviews</a>
+            <a href="about.html" class="text-sm font-medium text-blue-400 hover:text-blue-300 transition-colors">About</a>
+            <a href="contact.html" class="text-sm font-medium text-blue-400 hover:text-blue-300 transition-colors mt-2">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="py-32 relative z-10">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h1 class="text-4xl md:text-5xl font-semibold tracking-tight text-white mb-4">About WebsiteMax</h1>
+                <p class="text-gray-400 text-base max-w-2xl mx-auto">A modern web design service built as a side hustle while studying at university. I help local businesses get online with clean, responsive websites.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <div class="glass-card rounded-3xl p-10">
+                    <h2 class="text-2xl font-semibold text-white mb-4">Who I Am</h2>
+                    <p class="text-gray-300 leading-relaxed">I’m currently a university student studying robotics, and I build websites on the side. WebsiteMax started as a way to gain real-world experience while helping small businesses grow online. Every project is handled personally, from planning to launch.</p>
+                    <ul class="mt-6 space-y-3 text-gray-300">
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-blue-400 mt-1" width="18" stroke-width="1.5"></iconify-icon>
+                            Practical experience from real projects
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-blue-400 mt-1" width="18" stroke-width="1.5"></iconify-icon>
+                            Personal attention — I do not outsource work
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <iconify-icon icon="solar:check-circle-linear" class="text-blue-400 mt-1" width="18" stroke-width="1.5"></iconify-icon>
+                            Comfortable working with budgets & timelines
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="glass-card rounded-3xl p-10">
+                    <h2 class="text-2xl font-semibold text-white mb-4">What You Can Expect</h2>
+                    <p class="text-gray-300 leading-relaxed">When you work with me, you get a website that’s built to look great on phones and desktops, with the option to expand as your business grows. I focus on clean layouts, easy navigation, and fast performance.</p>
+
+                    <div class="mt-6 space-y-5">
+                        <div>
+                            <h3 class="text-lg font-semibold text-white">Fast turnaround</h3>
+                            <p class="text-gray-300">Most sites can be launched within a couple of weeks after content is approved.</p>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-white">Support included</h3>
+                            <p class="text-gray-300">I offer support after launch to make sure everything runs smoothly.</p>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-white">Transparent pricing</h3>
+                            <p class="text-gray-300">All pricing is shared up front. Your total cost depends on the scope of the project.</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-10">
+                        <a href="contact.html" class="inline-flex items-center justify-center px-8 py-3 text-sm font-semibold text-white bg-blue-500/90 rounded-full hover:bg-blue-500 transition-colors">
+                            Get in touch
+                            <iconify-icon icon="solar:arrow-right-linear" class="ml-2" width="18" stroke-width="1.5"></iconify-icon>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/5 py-12 relative z-10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex flex-col items-center md:items-start">
+                <img src="original.png" alt="Company Logo" class="h-8 w-auto mb-1">
+                <span class="text-xs text-gray-400 mb-1">Builds by Kaleb</span>
+            </div>
+            
+            <p class="text-xs text-gray-500">
+                &copy; 2026 WebsiteMax. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Interactive Mobile Menu
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                menu.classList.add('flex');
+            } else {
+                menu.classList.add('hidden');
+                menu.classList.remove('flex');
+            }
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                const menu = document.getElementById('mobile-menu');
+                menu.classList.add('hidden');
+                menu.classList.remove('flex');
+            });
+        });
+    </script>
+</body>
+</html>
